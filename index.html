@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список задач</title><!--Заголовок страницы-->
+    <script src="https://cdn.tailwindcss.com"></script><!--Tailwind подключение-->
+</head>
+<body class="bg-slate-100 min-h-screen">
+    <div class="max-w-4xl mx-auto p-8">
+        <h1 class="text-3xl font-bold text-slate-800 mb-4"><!--Заголовок страницы-->
+            Мой список задач
+        </h1>
+        <p class="text-slate-500 mb-8">
+            index.prescript.html
+        </p>
+        <div class="bg-white rounded-xl shadow-sm p-6">
+            <h2 class="text-xl font-semibold mb-4">
+                Задачи списка
+            </h2>
+            <div class="flex gap-2 mb-5">
+                <select id = "boardSelect" class="border border-slate-300 rounded-lg px-3 py-2 bg-white">
+                    <option value="Общие">Общие</option>
+                </select>
+                <button id="addBoardButton" class="bg-slate-700 hover:bg-slate-800 text-white px-4 py-2 rounded-lg">
+                    + Новая доска
+                </button>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <input id="taskInput" type="text" placeholder="Введите новую задачу..." class="flex-1 min-w-0 border rounded-lg p-2">
+                <button id="addTaskButton" class="bg-blue-600 text-white px-4 py-2 rounded-lg">
+                    Добавить
+                </button>
+                <button id="voiceButton" class="bg-blue-600 text-white px-4 py-2 rounded-lg">
+                    &#127908;
+                </button>
+                <button id="pasteButton" class="bg-blue-600 text-white px-4 py-2 rounded-lg">
+                    Вставить
+                </button>
+            </div>
+            <p id="voiceStatus" class="text-sm text-gray-500 mt-2"></p>
+            <ul id="taskList" class="space-y-3">               
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
